@@ -6,7 +6,7 @@ To assemble the different components of a socket and spigot joint and study its 
 
 **NAME:** S.AMARNATH
 
-**REG NO:**212224250001
+**REG NO:** 212224250001
 
 **2. APPARATUS REQUIRED:**
 1. Socket and spigot joint components
